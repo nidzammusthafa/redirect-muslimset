@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://muslimset.nidzam0501.workers.dev/$1"
+    }
+  ]
+}
